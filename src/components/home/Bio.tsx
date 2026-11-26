@@ -3,10 +3,10 @@ import SocialLinks from '@/components/links/Links';
 
 const Bio = () => {
   const bioText = `
-    I started coding almost 10 years ago, and I've been building for the web as a professional developer since 2022.
-    I am a problem solver, curious, and love working towards improving my skills in whatever I do.
-    I was drawn to software development because it allows me to flex my creative muscles while creating something I am passionate about.
-    I'm always happy to connect with people to share ideas!
+    I started coding almost 10 years ago, and since 2022 I've been building e-commerce SaaS apps in the Shopify ecosystem.
+    My focus is frontend: the React and TypeScript storefront widgets and merchant dashboards used by over 4,000 Shopify merchants,
+    with PHP, Symfony, and Node.js on the backend. I'm curious, love improving my skills, and enjoy the creative side of building tools people actually use.
+    I'm always happy to connect and share ideas!
   `;
 
   return (

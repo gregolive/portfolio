@@ -2,7 +2,7 @@ import useTypewriter from '@/hooks/useTypewriter';
 import StyledBanner, { Console, Arrows } from './StyledBanner';
 import { Code } from '@/components/styled/Styled';
 
-const TITLES = ['Full-stack developer', 'OS Contributor', 'Designer'];
+const TITLES = ['Full-stack developer', 'App builder', 'Designer'];
 
 const Banner = () => {
   const title = useTypewriter(TITLES, { typeSpeed: 100, backDelay: 2000, backSpeed: 60 });

@@ -31,7 +31,7 @@ const recentProjects: Project[] = [
       A Japanese learning site that writes itself. Every morning a scheduled job picks the next word from the
       JMdict dictionary and uses the Claude API to write a simple-Japanese definition and example sentences at
       three skill levels. Code checks every sentence, a second Claude call reviews them, and the site redeploys,
-      so a new word goes live each day with anybody touching it.
+      so a new word goes live each day without anybody touching it.
     `,
     pipeline: [
       {

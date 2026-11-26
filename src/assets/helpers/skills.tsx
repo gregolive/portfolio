@@ -33,16 +33,16 @@ const frameworks: Tag[] = [
     icon: <i className='devicon-react-original colored'></i>,
   },
   {
-    text: 'React Native',
-    icon: <i className='devicon-reactnative-original colored'></i>,
-  },
-  {
     text: 'Astro',
     icon: <i className='devicon-astro-plain colored'></i>,
   },
   {
     text: 'Symfony',
     icon: <i className='devicon-symfony-original colored'></i>,
+  },
+  {
+    text: 'Doctrine ORM',
+    icon: <i className='devicon-doctrine-plain colored'></i>,
   },
   {
     text: 'Remix',

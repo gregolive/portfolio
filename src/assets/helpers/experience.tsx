@@ -26,11 +26,12 @@ const experience: Job[] = [
       B2B e-commerce SaaS startup in the Shopify ecosystem that helps thousands of businesses sell better online. 
     `,
     responsibilities: [
-      'Build customer-facing widgets that integrate seamlessly with different e-commerce storefronts and improve merchant shopping experience and sales, while being mindful of accessibility and responsive design',
-      'Develop merchant-facing admin dashboards following Shopify design systems, providing intuitive interfaces for feature management and customization, analytics, and third-party service integrations',
-      'Iterate rapidly on frontend user interfaces based on user feedback and analytics, ensuring high-performing and reliable product experiences while taking ownership of feature delivery from design to implementation',
-      'Create robust back-end workflows that interface with the Shopify GraphQL and REST APIs alongside real-time webhooks to process core business logic and handle high-volume event triggers',
-      'Deploy and manage application infrastructure on AWS and Cloudflare Workers, ensuring up-to-date API integrations, maintaining version control, and debugging production issues via back-end logs',
+      'Build customer-facing storefront widgets in React and TypeScript, used by over 4,000 Shopify merchants and millions of their customers, with accessible, responsive design that works across many storefront themes',
+      "Develop merchant admin dashboards following Shopify's design system, including self-serve setup for non-technical merchants, and own features from spec to production",
+      'Create and document reusable UI components in Storybook, covered by unit tests written with Jest',
+      "Implement backend features, mostly in PHP and Symfony with some Node.js, that integrate with the Shopify GraphQL and REST Admin APIs to give merchants features Shopify doesn't offer natively",
+      'Model data and persist merchant and storefront data with Doctrine ORM and SQL',
+      'Deploy and maintain services on AWS and Cloudflare Workers, and debug production issues from backend logs',
     ],
     tags: [
       {
@@ -54,12 +55,20 @@ const experience: Job[] = [
         icon: <i className='devicon-symfony-original'></i>,
       },
       {
+        text: 'Doctrine ORM',
+        icon: <i className='devicon-doctrine-plain'></i>,
+      },
+      {
         text: 'SQL',
         icon: <i className='devicon-azuresqldatabase-plain'></i>,
       },
       {
         text: 'GraphQL',
         icon: <i className='devicon-graphql-plain'></i>,
+      },
+      {
+        text: 'Node.js',
+        icon: <i className='devicon-nodejs-plain'></i>,
       },
       {
         text: 'AWS',
@@ -70,12 +79,12 @@ const experience: Job[] = [
         icon: <i className='devicon-cloudflare-plain'></i>,
       },
       {
-        text: 'Yarn',
-        icon: <i className='devicon-yarn-plain'></i>,
-      },
-      {
         text: 'Storybook',
         icon: <i className='devicon-storybook-plain'></i>,
+      },
+      {
+        text: 'Jest',
+        icon: <i className='devicon-jest-plain'></i>,
       },
       {
         text: 'Claude',
